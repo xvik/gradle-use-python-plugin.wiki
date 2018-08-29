@@ -1,4 +1,4 @@
-WARNING: works like this only starting from version 1.2.0!
+**WARNING**: works like this only starting from version 1.2.0!
 
 NOTE: By default, plugin will create virtualenv in the root project (`/.gradle/python/`) in order to re-use environment for all modules.
 This can be changed by setting custom `python.envPath` value.
